@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/youtube", "destination": "https://hook.eu1.make.com/qnfzvk1hz50k3xsaf58litk5pvtwegci" },
+    { "source": "/instagram", "destination": "https://hook.eu1.make.com/tj9aahv7swdxrvpu98m6ygly55xm3e9y" },
+    { "source": "/tiktok", "destination": "https://hook.eu1.make.com/v6c319jpyp1wbo5q2vzwcq7sjtsfu1fn" },
+    { "source": "/privacy", "destination": "https://hook.eu1.make.com/ews09b6rkpt40erxs4ohfuraw1am7ot0" },
+    { "source": "/(.*)", "destination": "https://hook.eu1.make.com/2fy1hokl88vxbk8hfw2g6sow1m2ci7d8" }
+  ]
+}
